@@ -33,16 +33,6 @@ nuelsec@github:~$ neofetch
 
 ---
 
-### 🛡️ GarraIA Sec — Pesquisa & Ferramentas Open-Source
-
-A **GarraIA Sec** nasce com o propósito de levar engenharia de segurança real — simples, auditável e sem caixa-preta — para operações de T.I. e defesa corporativa.
-
-| Projeto | Descrição | Stack |
-| :--- | :--- | :--- |
-| **[`garraia-sec-remote`](https://github.com/nuelsecurity0/garraia-sec-remote)** | Plataforma open-source de **acesso remoto Zero-Trust (VNC Loopback-Only)** e gestão de frota Windows com túnel WebSocket *outbound*, seletor de monitores, trava de teclado/mouse com auto-destravamento, pop-ups na tela do usuário, Drag &amp; Drop 100 MB, login 3FA + bloqueio de IP e auditoria LGPD. | `Go` · `Win32` · `Node.js` · `noVNC` |
-
----
-
 <p align="center">
   <b>Quer conhecer o trabalho ou trocar ideia sobre segurança?</b><br>
   <a href="https://nuelsec.netlify.app/"><b>nuelsec.netlify.app</b></a> ·
