@@ -1,8 +1,8 @@
 <div align="center">
 
-<p><code>~/nuelsec · offensive security · BR · PT / EN</code></p>
+<p><code>~/nuelsec · offensive security · PT / EN</code></p>
 
-<h1>Cainã Emanuel (<code>nuelsec</code>)</h1>
+<h1>Cainã Emanuel (<code>nuelsec</code>) 🇧🇷</h1>
 
 <p>
   <b>Pesquisador de Segurança Ofensiva &amp; Founder da GarraIA Sec</b><br />
@@ -10,7 +10,7 @@
 </p>
 
 <p>
-  <a href="https://nuelsec.netlify.app/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-0B1220?style=for-the-badge&logo=netlify&logoColor=39D353" alt="Portfólio" /></a>
+  <a href="https://nuelsec.fun"><img src="https://img.shields.io/badge/nuelsec.fun-0B1220?style=for-the-badge&logo=gnubash&logoColor=39D353" alt="Portfólio nuelsec.fun" /></a>
   <a href="https://bugcrowd.com/h/nuelsec"><img src="https://img.shields.io/badge/Bugcrowd-F26822?style=for-the-badge&logo=bugcrowd&logoColor=white" alt="Bugcrowd" /></a>
   <a href="https://app.hackthebox.com/users/3317706"><img src="https://img.shields.io/badge/Hack_The_Box-1A1A1A?style=for-the-badge&logo=hackthebox&logoColor=9FEF00" alt="Hack The Box" /></a>
   <a href="https://beacons.ai/nuelsec"><img src="https://img.shields.io/badge/Links-0B1220?style=for-the-badge&logo=linktree&logoColor=39D353" alt="Links" /></a>
@@ -26,7 +26,7 @@
 - 💥 **Impacto Real (2026):** **RCE** validado em subdomínio pela inteligência da **PM-SP** + vulnerabilidade validada na **CAIXA.GOV.BR**, com reconhecimento oficial do **CTIR Gov.BR**.
 - 🎯 **Especialidade:** Exploração manual de **Web, API, Network & Infra** em superfícies críticas (**Gov & Fintech**) — onde automação para e a lógica começa.
 - 🏗️ **Builder (Zero-Trust):** Founder da **GarraIA Sec** — construo ferramentas *open-source* defensivas e operacionais (`Go`, `Node.js`, `Python`, `Bash`, `Win32`).
-- 🌐 **Atuação:** Bilíngue (**PT / EN**), aberto a programas de **VDP / Bug Bounty**, colaborações *open-source* e testes autorizados.
+- 🌐 **Atuação:** Brasil 🇧🇷 · Bilíngue (**PT / EN**), aberto a programas de **VDP / Bug Bounty**, colaborações *open-source* e testes autorizados.
 
 ---
 
@@ -76,6 +76,7 @@ nuelsec@github:~$ neofetch
    /'\_   _/`\      Focus:    Gov & Fintech · Web & API · Infra
    \___)=(___/      Stack:    Go · Node.js · Python · Bash · Win32
                     Lang:     PT / EN (BRT)
+                    Site:     https://nuelsec.fun
                     Status:   validando o que o scanner não vê
 ```
 
@@ -83,7 +84,7 @@ nuelsec@github:~$ neofetch
 
 <p align="center">
   <b>Quer testar a segurança de algo seu ou colaborar em pesquisa / open-source?</b><br />
-  <a href="https://nuelsec.netlify.app/"><b>nuelsec.netlify.app</b></a> ·
+  <a href="https://nuelsec.fun"><b>nuelsec.fun</b></a> ·
   <a href="mailto:nuelsec@proton.me">nuelsec@proton.me</a>
 </p>
 
