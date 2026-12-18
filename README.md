@@ -68,16 +68,17 @@ Ferramentas automatizadas servem como apoio inicial, nunca como conclusão. Cada
 
 ```console
 nuelsec@github:~$ neofetch
-       .--.         nuelsec@github
-      |o_o |        ──────────────────────────────────────────
-      |:_/ |        User:     Cainã Emanuel (nuelsec)
-     //   \ \       Role:     Offensive Security Researcher
-    (|     | )      Org:      Founder @ GarraIA Sec
-   /'\_   _/`\      Focus:    Gov & Fintech · Web & API · Infra
-   \___)=(___/      Stack:    Go · Node.js · Python · Bash · Win32
-                    Lang:     PT / EN (BRT)
-                    Site:     https://nuelsec.fun
-                    Status:   validando o que o scanner não vê
+    .-------------.        nuelsec@github
+  .'               '.      ──────────────────────────────────────────
+ /    ||\\     ||    \     User:     Cainã Emanuel (nuelsec)
+|     || \\    ||     |    Role:     Offensive Security Researcher
+|     ||  \\   ||     |    Org:      Founder @ GarraIA Sec
+|     ||   \\  ||     |    Focus:    Gov & Fintech · Web & API · Infra
+ \    ||    \\ ||    /     Stack:    Go · Node.js · Python · Bash · Win32
+  \   ||     \\||   /      Origin:   Brasil
+   '.             .'       Lang:     PT / EN (BRT)
+     '-.       .-'         Site:     https://nuelsec.fun
+        '-._.-'            Status:   validando o que o scanner não vê
 ```
 
 <div align="center">
