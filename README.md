@@ -1,12 +1,12 @@
 <div align="center">
 
-<p><code>~/nuelsec · offensive security · PT / EN</code></p>
+<p><code>~/nuelsec · segurança ofensiva · PT / EN</code></p>
 
 <h1>Cainã Emanuel (<code>nuelsec</code>) 🇧🇷</h1>
 
 <p>
-  <b>Pesquisador de Segurança Ofensiva &amp; Founder da GarraIA Sec</b><br />
-  <em>Segurança ofensiva com método, paciência e prova — encontro o que os scanners não veem.</em>
+  <b>Pesquisador de Segurança Ofensiva · Fundador da GarraIA Sec</b><br />
+  <em>Segurança ofensiva baseada em método, paciência e evidência.</em>
 </p>
 
 <p>
@@ -21,50 +21,50 @@
 
 ---
 
-### `[01]` TL;DR
+### `[01]` Resumo
 
-- 💥 **Impacto Real (2026):** **RCE** validado em subdomínio pela inteligência da **PM-SP** + vulnerabilidade validada na **CAIXA.GOV.BR**, com reconhecimento oficial do **CTIR Gov.BR**.
-- 🎯 **Especialidade:** Exploração manual de **Web, API, Network & Infra** em superfícies críticas (**Gov & Fintech**) — onde automação para e a lógica começa.
-- 🏗️ **Builder (Zero-Trust):** Founder da **GarraIA Sec** — construo ferramentas *open-source* defensivas e operacionais (`Go`, `Node.js`, `Python`, `Bash`, `Win32`).
-- 🌐 **Atuação:** Brasil 🇧🇷 · Bilíngue (**PT / EN**), aberto a programas de **VDP / Bug Bounty**, colaborações *open-source* e testes autorizados.
+- **Divulgação responsável (2026):** Execução remota de código (RCE) validada em subdomínio pela inteligência da **PM-SP** e vulnerabilidade validada na **CAIXA.GOV.BR**, com reconhecimento oficial do **CTIR Gov.BR**.
+- **Atuação técnica:** Análise manual de aplicações **Web, APIs, redes e infraestrutura**, com foco em ambientes públicos e financeiros.
+- **Engenharia:** Fundador da **GarraIA Sec**, onde desenvolvo ferramentas *open-source* voltadas a acesso remoto Zero-Trust, defesa e operação (`Go`, `Node.js`, `Python`, `Bash` e `Win32`).
+- **Disponibilidade:** Atendimento em português e inglês para programas de divulgação responsável (VDP), *bug bounty*, colaborações *open-source* e avaliações de segurança autorizadas.
 
 ---
 
 ### `[02]` `~/log` — Resultados Validados
 
-> *Todo item listado abaixo foi validado manualmente, documentado com prova reprodutível e reportado sob escopo autorizado.*
+> *Todos os registros abaixo referem-se a achados verificados manualmente, documentados com prova de conceito reprodutível e reportados dentro de escopo autorizado.*
 
-| Alvo / Órgão | Resultado | Ano | Status |
+| Instituição | Descrição | Ano | Status |
 | :--- | :--- | :---: | :---: |
-| **PM-SP** | **RCE** em subdomínio com execução remota provada passo a passo e aceita pela inteligência do órgão. | `2026` | ![APROVADO](https://img.shields.io/badge/APROVADO-238636?style=flat-square) |
-| **CAIXA.GOV.BR** | Vulnerabilidade validada em superfície federal crítica com evidência e reprodução completa. | `2026` | ![VALIDADA](https://img.shields.io/badge/VALIDADA-238636?style=flat-square) |
-| **CTIR Gov.BR** | Reconhecimento oficial da equipe de resposta a incidentes do governo federal brasileiro. | `2026` | ![OFICIAL](https://img.shields.io/badge/OFICIAL-238636?style=flat-square) |
+| **PM-SP** | Execução remota de código (RCE) identificada em subdomínio, documentada passo a passo e validada pela inteligência da instituição. | `2026` | ![APROVADO](https://img.shields.io/badge/APROVADO-238636?style=flat-square) |
+| **CAIXA.GOV.BR** | Vulnerabilidade identificada e validada em superfície federal, entregue com evidências e roteiro completo de reprodução. | `2026` | ![VALIDADA](https://img.shields.io/badge/VALIDADA-238636?style=flat-square) |
+| **CTIR Gov.BR** | Reconhecimento oficial emitido pelo Centro de Prevenção, Tratamento e Resposta a Incidentes Cibernéticos de Governo. | `2026` | ![OFICIAL](https://img.shields.io/badge/OFICIAL-238636?style=flat-square) |
 
 ---
 
-### `[03]` `~/projects` — Engenharia & Labs
+### `[03]` `~/projects` — Projetos Selecionados
 
-| Projeto | Descrição | Stack |
+| Projeto | Descrição | Tecnologias |
 | :--- | :--- | :--- |
-| 🛡️ **[GarraIA Sec Remote](https://github.com/nuelsecurity0/garraia-sec-remote)** | Plataforma *open-source* de acesso remoto **Zero-Trust** (VNC *loopback-only*) e gestão de frota Windows com túnel WebSocket *outbound*, login **3FA**, bloqueio de IP, controle de input/monitores e auditoria **LGPD**. | `Node.js` · `WebSocket` · `Win32` |
-| 🧪 **[Linux Cyber Lab 1](https://github.com/nuelsecurity0/linux-cyber-lab1)** | Servidor Linux intencionalmente vulnerável com ciclo completo **Red Team → Blue Team**: recon, movimento lateral, escalada para `root` e fechamento com análise de logs, regras `auditd` e *hardening* validado por script. | `Linux` · `Bash` · `auditd` |
+| **[GarraIA Sec Remote](https://github.com/nuelsecurity0/garraia-sec-remote)** | Plataforma *open-source* de acesso remoto Zero-Trust (VNC restrito a *loopback*) e gestão de estações Windows, com túnel WebSocket *outbound*, autenticação 3FA, bloqueio por IP, controle de entrada/monitores e trilha de auditoria alinhada à LGPD. | `Node.js` · `WebSocket` · `Win32` |
+| **[Linux Cyber Lab 1](https://github.com/nuelsecurity0/linux-cyber-lab1)** | Ambiente Linux intencionalmente vulnerável estruturado para prática completa de ataque e defesa: enumeração, movimentação lateral e elevação de privilégios, seguidos de análise de logs, regras de `auditd` e *hardening* verificado por script. | `Linux` · `Bash` · `auditd` |
 
 ---
 
-### `[04]` `~/skills` — Superfície & Metodologia
+### `[04]` `~/skills` — Áreas de Atuação e Metodologia
 
-| Frente | Vetores & Foco |
+| Frente | Escopo Técnico |
 | :--- | :--- |
-| **Web Application** | `XSS` · `SSRF` · `SQLi` · Autorização quebrada · Lógica de negócio |
-| **API & Auth** | `OAuth` · `JWT` · `IDOR / BOLA` · Endpoints esquecidos e controle de acesso |
-| **Network & Infra** | Recon de superfície · Subdomínios órfãos · Serviços expostos · `RCE` · `Smuggling` |
-| **Scripting & Report** | Automação de recon/triagem (`Go`, `Python`, `Bash`) · `CVSS` realista · Reprodução limpa |
+| **Aplicações Web** | `XSS` · `SSRF` · `SQLi` · Quebra de controle de acesso · Falhas de lógica de negócio |
+| **APIs e Autenticação** | `OAuth` · `JWT` · `IDOR / BOLA` · Exposição de endpoints e falhas de autorização |
+| **Redes e Infraestrutura** | Mapeamento de superfície · Subdomínios órfãos · Serviços expostos · `RCE` · `HTTP Smuggling` |
+| **Automação e Relatórios** | Scripts de apoio em `Go`, `Python` e `Bash` · Classificação `CVSS` fiel ao impacto · Relatórios reprodutíveis |
 
-- **Scanner é apoio, não veredito:** toda descoberta é validada à mão antes de virar report.
-- **Raciocínio em cadeia:** um achado menor quase sempre abre caminho para impacto crítico.
-- **Report que resolve:** passo a passo executável na primeira tentativa e `CVSS` alinhado ao impacto real.
+Ferramentas automatizadas servem como apoio inicial, nunca como conclusão. Cada vulnerabilidade é verificada manualmente, avaliada em cadeia de impacto e documentada para que a equipe responsável consiga reproduzir e corrigir o problema sem ambiguidade.
 
 ---
+
+### `[05]` `~/stats` — Ambiente e Linguagens
 
 ```console
 nuelsec@github:~$ neofetch
@@ -80,12 +80,18 @@ nuelsec@github:~$ neofetch
                     Status:   validando o que o scanner não vê
 ```
 
+<div align="center">
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=nuelsecurity0&layout=compact&hide=html&bg_color=0B1220&title_color=39D353&text_color=C9D1D9&border_color=30363D&hide_border=false" width="420" alt="Linguagens mais usadas no GitHub" />
+</div>
+
 ---
 
 <p align="center">
-  <b>Quer testar a segurança de algo seu ou colaborar em pesquisa / open-source?</b><br />
+  <b>Para contato profissional, avaliações autorizadas ou colaboração em projetos:</b><br />
   <a href="https://nuelsec.fun"><b>nuelsec.fun</b></a> ·
   <a href="mailto:nuelsec@proton.me">nuelsec@proton.me</a>
 </p>
+
+<p align="center"><sub>Todo teste é conduzido exclusivamente sob autorização prévia e dentro do escopo definido.</sub></p>
 
 <p align="center"><i>"Segurança ofensiva não é sobre ferramenta. É sobre método."</i></p>
