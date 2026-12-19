@@ -63,7 +63,7 @@
 Ferramentas automatizadas servem como apoio inicial, nunca como conclusão. Cada vulnerabilidade é verificada manualmente, avaliada em cadeia de impacto e documentada para que a equipe responsável consiga reproduzir e corrigir o problema sem ambiguidade.
 
 ---
-<script src="https://tryhackme.com/badge/t/936968b403196d78271466cb4683d0b00f9671f0e80ef9dd75507d5fba16f73c7e162cd63ecea9978ad8722a2219a9ef?theme=dark"></script>
+<img src="https://tryhackme.com/badge/t/936968b403196d78271466cb4683d0b00f9671f0e80ef9dd75507d5fba16f73c7e162cd63ecea9978ad8722a2219a9ef?theme=dark"></img>
 
 ### `[05]` `~/stats` — Ambiente e Linguagens
 
